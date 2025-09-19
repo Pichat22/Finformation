@@ -1,0 +1,1 @@
+<img src="{{asset('images/registre.png')}}" Width="120" alt="" srcset="">
